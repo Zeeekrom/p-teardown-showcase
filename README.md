@@ -4,6 +4,8 @@
 
 **Cross-language system teardown: language properties, runtime boundaries and AI failure patterns across real building blocks**
 
+> **Reading room (invite only):** fuller design notes, diagrams and progress. [Sign in with your email →](https://invite.evanh.dev/t1-2/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+
 ## The idea
 
 AI can generate syntactically valid Python, TypeScript, C# or C++ in seconds, yet production systems assign different blocks to different languages for concrete reasons: type guarantees, concurrency models, memory/resource lifecycles and ecosystem fit — and AI introduces distinct blind spots in each language.
