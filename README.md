@@ -2,7 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Cross-language system teardown: language properties, runtime boundaries and AI failure patterns across real building blocks**
+**Cross-language system teardown: language properties, runtime boundaries and AI failure patterns across real building blocks**. **Research**: the tools have been tried on two of my own projects; no teardown card is finished yet.
+
+| | |
+|---|---|
+| **Problem** | AI writes working code in any language in seconds. The hard part is seeing what a module does inside a real system, which way it fails, and where each language's properties help or hurt; and AI cuts corners in different places in each language. |
+| **What I built** | A fixed six-question "teardown card" for taking a real module from one of my own projects apart, plus an offline toolchain on my own computer to read the code: Repomix (packs a repository into one file) and deepwiki-open (indexes a repository and answers questions about it), both open source under MIT, with a small model running locally. |
+| **Key choice** | Take apart real systems I already run instead of inventing exercises, and keep it offline: code from my private projects never goes to an online service. Each card is designed to include a step that checks the module without AI. |
+| **Results** | No teardown results yet: 0 cards finished. What exists is a feasibility test on 4 December: on my computer, with a small local model, indexing a project took 18 to 35 seconds and one architecture question took about 72 to 73 seconds (one run each). The notes say the answers were right but not how that was checked. |
+| **My part, AI's part** | An AI coding agent (Antigravity) set up and trial-ran the toolchain and wrote the project plan. I set the spec and the rules, decided how each result is checked, and accepted or rejected every change. The plan is to check each card against the code by hand, without AI; no card has reached that step yet. |
+| **What went wrong, and limits** | While setting it up, the indexing tool silently dropped batches of long code lines, so no index could be built; it was found at that point and fixed. Limits: no card exists yet, the whole route has not been walked end to end, and the answers were not independently checked. |
+| **Tools** | Repomix · deepwiki-open · Ollama · qwen3:4b · Antigravity |
 
 > [!IMPORTANT]
 > **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
