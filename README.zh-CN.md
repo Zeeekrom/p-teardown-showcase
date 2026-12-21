@@ -14,7 +14,10 @@
 | **出过的问题和局限** | 搭建时，索引工具遇到很长的代码行会悄悄丢掉整批数据，结果建不出索引；当场发现，已修好。局限：还没有一张反拆卡，整条流程没有从头走过一遍，答案对不对也没有独立核对过。 |
 | **用了什么** | Repomix · deepwiki-open · Ollama · qwen3:4b · Antigravity |
 
-> 这个项目更完整的介绍（设计说明、结构图、数据和关键代码）随求职材料附上，也可以[找我要](https://invite.evanh.dev/zh/request/)。
+> [!IMPORTANT]
+> **想看完整的项目材料？** 设计说明、结构图、数据和关键代码都在里面。如果你有我的简历，点简历里的“Project notes”就能直接查看；也可以留个邮箱，我给你开通。
+>
+> [![找我要项目材料](https://img.shields.io/badge/%E6%89%BE%E6%88%91%E8%A6%81%E9%A1%B9%E7%9B%AE%E6%9D%90%E6%96%99-f0b44c?style=for-the-badge)](https://invite.evanh.dev/zh/request/) [![已经开通？登录 →](https://img.shields.io/badge/%E5%B7%B2%E7%BB%8F%E5%BC%80%E9%80%9A%EF%BC%9F%E7%99%BB%E5%BD%95%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/zh/t1-2/)
 
 ## 想法
 
