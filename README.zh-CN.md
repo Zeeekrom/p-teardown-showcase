@@ -14,6 +14,10 @@
 | **出过的问题和局限** | 搭建时，索引工具遇到很长的代码行会悄悄丢掉整批数据，结果建不出索引；当场发现，调了设置后正常。局限：整条流程还没从头走过一遍，工具给的答案对不对也没有独立核对过。 |
 | **用了什么** | Repomix · deepwiki-open · Ollama · qwen3:4b · Antigravity |
 
+<a href="images/poster.zh.jpg"><img src="images/poster.zh.jpg" width="300" alt="一页海报"></a>
+
+**一页海报** · [English](images/poster.en.jpg)
+
 > [!IMPORTANT]
 > **想看完整的项目材料？** 设计说明、结构图、数据和关键代码都在里面。如果你有我的简历，点简历里的“Project notes”就能直接查看；也可以留个邮箱，我给你开通。
 >

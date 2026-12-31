@@ -14,6 +14,10 @@
 | **What went wrong, and limits** | During setup, the indexing tool silently dropped whole batches when code lines were very long, so no index could be built; it was caught on the spot and a settings change fixed it. Limits: the whole route has not been walked end to end, and the tools' answers were not independently checked. |
 | **Tools** | Repomix · deepwiki-open · Ollama · qwen3:4b · Antigravity |
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](images/poster.zh.jpg)
+
 > [!IMPORTANT]
 > **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
 >
