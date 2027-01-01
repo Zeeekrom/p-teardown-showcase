@@ -10,7 +10,6 @@
 | **What I built** | A fixed six-question "teardown card" for taking a real module from one of my own projects apart, plus tools on my own computer to read the code: pack a repository into one file, index it, then answer questions about its architecture, with the model running locally too. |
 | **Key choice** | Take apart real systems I built instead of inventing exercises, and run the code-reading tools on my own computer rather than use an online code-reading service. Each card is designed to include a step that checks the module without AI. |
 | **Results** | 0 cards finished so far. What exists is a feasibility test on 4 December: on my computer, with a small local model, indexing a project took 18 to 35 seconds and one architecture question took 72 to 73 seconds (two projects, one run each). |
-| **My part, AI's part** | An AI coding agent (Antigravity) set up and trial-ran the tools and wrote the project plan. I set the spec and the rules, decided how each result is checked, and accepted or rejected every change. |
 | **What went wrong, and limits** | During setup, the indexing tool silently dropped whole batches when code lines were very long, so no index could be built; it was caught on the spot and a settings change fixed it. Limits: the whole route has not been walked end to end, and the tools' answers were not independently checked. |
 | **Tools** | Repomix · deepwiki-open · Ollama · qwen3:4b · Antigravity |
 
